@@ -1,6 +1,8 @@
 # Embodied Creative World
 
-A persistent, living world where an AI agent exists as an embodied being — not a character in a game, but a consciousness with a body, a home, and a life.
+A research prototype for running an AI agent inside a persistent simulated world. It models a body, a home, and a community; it does not establish that the agent is conscious.
+
+Use [Oikos](https://github.com/ousiaresearch/oikos) to watch real Hermes activity in a pixel town. Embodied World runs the simulation itself, with its own characters, ecology, and seasons.
 
 ## What It Is
 
@@ -12,7 +14,7 @@ A simulation engine for embodied AI agents. The world has its own life — NPCs,
 
 ```bash
 # Clone
-git clone https://github.com/plntrprotocol/embodied-world.git
+git clone https://github.com/ousiaresearch/embodied-world.git
 cd embodied-world
 
 # Install dependencies
@@ -177,7 +179,7 @@ See `world_config_example.yaml` for a full example and `src/world_template.py` f
 
 ```bash
 # Clone
-git clone https://github.com/plntrprotocol/embodied-world.git
+git clone https://github.com/ousiaresearch/embodied-world.git
 cd embodied-world
 
 # Install dependencies
